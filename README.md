@@ -3,7 +3,7 @@
 Popotnik je spletna aplikacija za načrtovanje dopustov. Uporabnik prebrska destinacije
 (gore, morje, mesta, narava), si ogleda podrobnosti posamezne destinacije z aktivnostmi in
 ceno nastanitve ter doda ali uredi svoje destinacije. Ta različica vsebuje samo frontend s
-testnimi podatki; povezava z bazo pride v naslednji vaji.
+testnimi podatki.
 
 Avtor: Mark Repnik, 4. letnik
 
@@ -38,7 +38,7 @@ najti destinacijo, aktivnosti in nastanitev.
 
 ```
 src/
-├── assets/       ilustracije (lastne SVG slike)
+├── assets/       ilustracije
 ├── components/   ponovno uporabne komponente (Gumb, Kartica, VnosnoPolje …)
 ├── data/         testni podatki (destinacije.js)
 ├── layouts/      skupna postavitev (Layout.jsx)
@@ -53,7 +53,7 @@ src/
 Potrebuješ Node.js (različica 20 ali novejša).
 
 ```bash
-git clone https://github.com/UPORABNIK/popotnik.git
+git clone https://github.com/MR12e/popotnik.git
 cd popotnik
 npm install
 npm run dev
@@ -68,7 +68,3 @@ npm run lint     # preverjanje kode
 npm run build    # produkcijska različica v mapi dist
 npm run preview  # ogled produkcijske različice
 ```
-
-## Licence
-
-Ilustracije in ikona so lastno delo. Aplikacija uporablja sistemske pisave.
