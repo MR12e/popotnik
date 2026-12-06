@@ -1,0 +1,148 @@
+import gore from '../assets/gore.svg';
+import morje from '../assets/morje.svg';
+import mesto from '../assets/mesto.svg';
+import narava from '../assets/narava.svg';
+
+// Testni podatki, ki začasno nadomeščajo podatke iz baze.
+// Vsak zapis ima enolični id in lastnosti, kot bodo kasneje shranjene v bazi.
+
+export const kategorije = ['Gore', 'Morje', 'Mesto', 'Narava'];
+
+export const destinacije = [
+  {
+    id: 1,
+    naziv: 'Bovec',
+    drzava: 'Slovenija',
+    kategorija: 'Gore',
+    opis: 'Izhodišče za rafting po Soči, pohode na Kanin in obisk slapa Boka.',
+    cenaNaNoc: 65,
+    ocena: 4.8,
+    aktivnosti: ['Rafting', 'Pohodništvo', 'Kolesarjenje'],
+    slika: gore,
+  },
+  {
+    id: 2,
+    naziv: 'Piran',
+    drzava: 'Slovenija',
+    kategorija: 'Morje',
+    opis: 'Srednjeveško mestece ob morju z ozkimi ulicami in razgledom z obzidja.',
+    cenaNaNoc: 85,
+    ocena: 4.7,
+    aktivnosti: ['Kopanje', 'Kulinarika', 'Kultura'],
+    slika: morje,
+  },
+  {
+    id: 3,
+    naziv: 'Dunaj',
+    drzava: 'Avstrija',
+    kategorija: 'Mesto',
+    opis: 'Prestolnica muzejev, kavarn in glasbe, idealna za podaljšan vikend.',
+    cenaNaNoc: 110,
+    ocena: 4.6,
+    aktivnosti: ['Kultura', 'Kulinarika', 'Nakupovanje'],
+    slika: mesto,
+  },
+  {
+    id: 4,
+    naziv: 'Plitvička jezera',
+    drzava: 'Hrvaška',
+    kategorija: 'Narava',
+    opis: 'Narodni park s šestnajstimi jezeri, povezanimi s slapovi in lesenimi potmi.',
+    cenaNaNoc: 70,
+    ocena: 4.9,
+    aktivnosti: ['Pohodništvo', 'Fotografija'],
+    slika: narava,
+  },
+  {
+    id: 5,
+    naziv: 'Kranjska Gora',
+    drzava: 'Slovenija',
+    kategorija: 'Gore',
+    opis: 'Pozimi smučanje, poleti kolesarske poti in jezero Jasna pod Julijci.',
+    cenaNaNoc: 90,
+    ocena: 4.5,
+    aktivnosti: ['Smučanje', 'Kolesarjenje', 'Pohodništvo'],
+    slika: gore,
+  },
+  {
+    id: 6,
+    naziv: 'Split',
+    drzava: 'Hrvaška',
+    kategorija: 'Morje',
+    opis: 'Mesto znotraj Dioklecijanove palače z bližnjimi otoki in plažami.',
+    cenaNaNoc: 95,
+    ocena: 4.6,
+    aktivnosti: ['Kopanje', 'Kultura', 'Nočno življenje'],
+    slika: morje,
+  },
+  {
+    id: 7,
+    naziv: 'Praga',
+    drzava: 'Češka',
+    kategorija: 'Mesto',
+    opis: 'Zgodovinsko središče z gradom, Karlovim mostom in živahnimi trgi.',
+    cenaNaNoc: 80,
+    ocena: 4.7,
+    aktivnosti: ['Kultura', 'Kulinarika', 'Nočno življenje'],
+    slika: mesto,
+  },
+  {
+    id: 8,
+    naziv: 'Dolomiti',
+    drzava: 'Italija',
+    kategorija: 'Gore',
+    opis: 'Ostri vrhovi, zavarovane plezalne poti in koče z odlično kuhinjo.',
+    cenaNaNoc: 120,
+    ocena: 4.9,
+    aktivnosti: ['Plezanje', 'Pohodništvo', 'Smučanje'],
+    slika: gore,
+  },
+  {
+    id: 9,
+    naziv: 'Bohinj',
+    drzava: 'Slovenija',
+    kategorija: 'Narava',
+    opis: 'Mirno ledeniško jezero, slap Savica in dostop do Vogla z žičnico.',
+    cenaNaNoc: 75,
+    ocena: 4.8,
+    aktivnosti: ['Kopanje', 'Pohodništvo', 'Kajakaštvo'],
+    slika: narava,
+  },
+  {
+    id: 10,
+    naziv: 'Lizbona',
+    drzava: 'Portugalska',
+    kategorija: 'Mesto',
+    opis: 'Mesto na sedmih gričih z rumenimi tramvaji, razgledišči in oceanom.',
+    cenaNaNoc: 100,
+    ocena: 4.7,
+    aktivnosti: ['Kultura', 'Kulinarika', 'Deskanje'],
+    slika: mesto,
+  },
+  {
+    id: 11,
+    naziv: 'Krka',
+    drzava: 'Hrvaška',
+    kategorija: 'Narava',
+    opis: 'Narodni park z mogočnimi slapovi Skradinski buk in samostanom na otočku.',
+    cenaNaNoc: 60,
+    ocena: 4.5,
+    aktivnosti: ['Pohodništvo', 'Fotografija', 'Kopanje'],
+    slika: narava,
+  },
+  {
+    id: 12,
+    naziv: 'Santorini',
+    drzava: 'Grčija',
+    kategorija: 'Morje',
+    opis: 'Vulkanski otok z belimi hišami, temnimi plažami in znamenitimi sončnimi zahodi.',
+    cenaNaNoc: 150,
+    ocena: 4.8,
+    aktivnosti: ['Kopanje', 'Kulinarika', 'Fotografija'],
+    slika: morje,
+  },
+];
+
+export function poisciDestinacijo(id) {
+  return destinacije.find((destinacija) => destinacija.id === Number(id));
+}
